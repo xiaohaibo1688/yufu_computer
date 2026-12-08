@@ -276,15 +276,7 @@
   ],
   "logo": "https://gitee.com/xiaohaibo66/cs/raw/master/mq.gif",
   "lives": [
-    {
-      "name": "live",
-      "type": 0,
-      "url": "http://43.249.195.13:10213/zuixin.txt",
-      "playerType": 3,
-      "epg": "http://tvapius.chenfengtv.com/api/diyp.php?ch={name}&date={date}",
-      "ua": "qukan",
-      "logo": "http://203.135.100.107:8018/store/images/{name}.png"
-    },
+    {"name":"\ud83d\udcfa \u5e73\u53f0\u76f4\u64ad","type":0,"url":"http://43.249.195.13:10213/zuixin.txt","epg":"http://tvapius.chenfengtv.com/api/diyp.php?ch={name}&date={date}","logo":"http://203.135.100.107:8018/store/images/{name}.png","ua":"qukan","playerType":1,"timeout":12}],"grouppro":[{"1":"\u70ed\u64ad"},{"2":"\u7f8e\u97e9"},{"3":"\u77ed\u5267"},{"4":"\u5c11\u513f"},{"5":"\u97f3\u4e50"},{"9":"\u76f4\u64ad"},
           {
       "name":"凤凰",
       "type":0,
