@@ -281,9 +281,9 @@
       "type": 0,
       "url": "http://43.249.195.13:10213/zuixin.txt",
       "playerType": 3,
-      "epg": "https://tv.mxdyeah.top/epgphp/index.php?ch={name}&date={date}",
-      "ua": "bingcha/1.1(mianfeifenxiang)",
-      "logo": "https://11.112114.xyz/logo/{name}.png"
+      "epg": "http://tvapius.chenfengtv.com/api/diyp.php?ch={name}&date={date}",
+      "ua": "qukan",
+      "logo": "http://203.135.100.107:8018/store/images/{name}.png"
     },
           {
       "name":"凤凰",
