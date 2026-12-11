@@ -77,9 +77,7 @@
 },
 {"key":"pingg","name":"🐌蜗牛影院(4k超清)","type":3,"api":"http://43.249.195.13:10213/pyy/gulugulu.py","searchable":1,
 "playerType":0,"group":"1","changeable":1,"quickSearch":1,"filterable":1},
-{
- "name":"⭐万彩影视(1080P)","type":3,"group":"1","api":"http://203.135.100.107:8866/asdasd/xinpy/\u4e07\u5f69\u574a\u5f71\u89c6.py","searchable":1,"category":"\u7efc\u5408"
-},
+
     {
       "key": "独播影视",
       "name": "🐶独库影视(1080P)",
@@ -100,17 +98,13 @@
         "url": "http://v.rbotv.cn"
       }
     },
-    {
-      "key":"瓜子影视",
-      "name":"🍁瓜子影视(高峰期不卡)",
-      "type":3,
-      "api":"csp_Gz360"
-    },
+    
       {
       "key":"茉莉",
       "name":"🍁茉莉影视(含4k超清)",
       "type":3,
       "api":"csp_AppGet",
+      "timeout":60,
       "searchable":1,
       "changeable":1,
       "ext":{
@@ -224,19 +218,6 @@
       "ext": "YoutubeSpider1$$$PL动作片#PL科幻片#PD沙雕穿越#中国动漫#PL小说#PL宝宝巴士#新闻直播#PL动物#PL风光#放松#PD短剧#PL战争剧#萌宝短剧#经典音乐#PL海洋#太空#穿越短剧",
       "filterable": 1
     },
-
-{
-"key":"木偶",
-"name":"❤木偶影视(4k超清)",
-"type":3,"api":"csp_PanWebShare","searchable":0,
-"quickSearch":0,
-"playerType":2,
-"filterable":1,
-"changeable":1,"ext":{"site":["https://123.666291.xyz","https://666.666291.xyz","https://www.muou.site","https://www.muou.asia"]}
-},
-
-  
-    
 
 {
 "key":"独播库","name":"🥇影库影视(1080P)","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/VmOlRys8_vip.js"
