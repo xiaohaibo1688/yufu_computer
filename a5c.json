@@ -85,6 +85,16 @@
       "type": 3,
       "api": "csp_Duboku"
     },
+    {
+      "key": "mac_mtyy7",
+      "name": "🍜麦田影视(1080P)",
+      "type": 3,
+      "api": "csp_MacWeb",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+    },
           {
       "key": "热播影视",
       "name": "🔥热播影视(1080p)",
