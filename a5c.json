@@ -106,7 +106,7 @@
       "type":3,
       "api":"csp_AppGet",
       "timeout":60,
-      "searchable":1,
+      "searchable":0,
       "changeable":1,
       "ext":{
         "site":"https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
