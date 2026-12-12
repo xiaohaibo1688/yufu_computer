@@ -85,17 +85,7 @@
       "type": 3,
       "api": "csp_Duboku"
     },
-    {
-      "key": "mac_mtyy7",
-      "name": "🍜麦田影视(1080P)",
-"jar":"https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
-      "type": 3,
-      "api": "csp_MacWeb",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
-    },
+    
           {
       "key": "热播影视",
       "name": "🔥热播影视(1080p)",
@@ -125,16 +115,7 @@
       },
       "hide":1
     },
-      {
-      "key": "一起影视",
-      "name": "👀一起看TV（1080P）",
-      "type": 3,
-      "api": "csp_AppYQK",
-      "jar": "https://gh-proxy.org/https://github.com/maccms2023/tvbox/raw/refs/heads/main/xiaosa.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+      
             {
             "key": "csp_Jpys",
             "name": "🥇金牌影视(1080P)",
@@ -181,10 +162,10 @@
       "filterable": 0
     },
 {"key":"独播库","name":"🥇播库影视(1080P)","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/js/VmOlRys8_vip.js"},
-{"key": "猎手","name": "🥇猎手丨影视","type": 3,"api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/猎手.py"},
-{"key":"py_文才","name":"🥇文才｜影视","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/文才影视.py","searchable":1,"quickSearch":1,"filterable":1,"ext":{"site":"https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn"}},
+{"key": "猎手","name": "🥇猎手影视(1080P)","type": 3,"api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/猎手.py"},
+{"key":"py_文才","name":"🥇文才影视(1080P)","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/文才影视.py","searchable":1,"quickSearch":1,"filterable":1,"ext":{"site":"https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn"}},
 
-{"key": "多多","name": "🥇多多丨影视","type": 3,"api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/duoduo.py"},
+{"key": "多多","name": "🥇多多影视(1080P)","type": 3,"api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/duoduo.py"},
 
     {
       "key":"苹果",
