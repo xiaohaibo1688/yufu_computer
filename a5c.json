@@ -137,7 +137,8 @@
     {
       "key": "cms_baofeng",
       "name": "暴风┃资源",
-      "type": 3,
+      "jar": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
+      "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
