@@ -39,33 +39,8 @@
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200"
     },
-         {
-      "key":"feifan",
-      "name":"🍀非凡影视(1080P)",
-      "type":1,
-      "api":"http://ffzy5.tv/api.php/provide/vod",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "categories":[
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "战争片",
-        "国产剧",
-        "大陆综艺",
-      ],
-      "hide":1
-    },
-         {
-      "key": "iQiYi影视",
-      "name": "🖥️奇艺影视(1080p)",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+        
+        
 {
 "key":"[4K]\u6cb3\u8c5a","name":"🐘奇奇影视(4k超清)","type":3,
 "group":"1",
@@ -100,21 +75,7 @@
       }
     },
     
-      {
-      "key":"茉莉",
-      "name":"🍁茉莉影视(含4k超清)",
-      "type":3,
-      "api":"csp_AppGet",
-      "timeout":60,
-      "searchable":0,
-      "changeable":1,
-      "ext":{
-        "site":"https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
-        "dataKey":"88689667dce61725",
-        "dataIv":"88689667dce61725"
-      },
-      "hide":1
-    },
+     
       
             {
             "key": "csp_Jpys",
@@ -127,16 +88,6 @@
             "ext": "https://y2s52n7.com"
         },
         
-      {
-                   "key": "iQiYi影视",
-                 "name": "🐆奇酷影视(1080p)",
-                 "type": 1,
-                 "api": "https://iqiyizyapi.com/api.php/provide/vod",
-                 "searchable": 1,
-                "quickSearch": 1,
-                "filterable": 1
-         },
-         
             
    {
 "key":"360资源","name":"🔥360资源(1080P)",
@@ -161,8 +112,7 @@
       "quickSearch": 0,
       "filterable": 0
     },
-{"key":"独播库","name":"🥇播库影视(1080P)","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/js/VmOlRys8_vip.js"},
-{"key": "猎手","name": "🥇猎手影视(1080P)","type": 3,"api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/猎手.py"},
+
 {"key":"py_文才","name":"🥇文才影视(1080P)","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/文才影视.py","searchable":1,"quickSearch":1,"filterable":1,"ext":{"site":"https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn"}},
 
 {"key": "多多","name": "🥇多多影视(1080P)","type": 3,"api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/duoduo.py"},
@@ -205,10 +155,6 @@
       "ext": "YoutubeSpider1$$$PL动作片#PL科幻片#PD沙雕穿越#中国动漫#PL小说#PL宝宝巴士#新闻直播#PL动物#PL风光#放松#PD短剧#PL战争剧#萌宝短剧#经典音乐#PL海洋#太空#穿越短剧",
       "filterable": 1
     },
-
-{
-"key":"独播库","name":"🥇影库影视(1080P)","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/VmOlRys8_vip.js"
-},
 
  
     {
