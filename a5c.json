@@ -88,6 +88,7 @@
     {
       "key": "mac_mtyy7",
       "name": "🍜麦田影视(1080P)",
+"jar":"https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
       "type": 3,
       "api": "csp_MacWeb",
       "searchable": 1,
@@ -206,12 +207,7 @@
       },
       "hide":1
     },
-    {
-"key":"毒舌影视",
-"name":"🖥️一起看TV(1080P)",
-"type":3,
-"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/毒舌影视.js"
-},
+    
     
 {
       "key": "油管webjar",
