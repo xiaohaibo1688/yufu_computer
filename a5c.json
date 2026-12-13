@@ -88,7 +88,9 @@
     "jar":"https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png",
     "ext":"7lj763gg0939791h1l3888jig44gi291li"
     },
-   
+   {
+"key":"jl","name":"🍊橘汁影视(1080p)","type":3,"api":"http://43.249.195.13:10213/pyy/\u6a58\u6c41.py","searchable":1,"group":"1","changeable":1,"quickSearch":1,"filterable":1
+},
 {
 "key":"py_文才","name":"🥇文才影视(1080P)","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/文才影视.py","searchable":1,"quickSearch":1,"filterable":1,"ext":{"site":"https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn"}},
 
