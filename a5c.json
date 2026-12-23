@@ -134,18 +134,14 @@
       "ext": "YoutubeSpider1$$$PL动作片#PL科幻片#PD沙雕穿越#中国动漫#PL小说#PL宝宝巴士#新闻直播#PL动物#PL风光#放松#PD短剧#PL战争剧#萌宝短剧#经典音乐#PL海洋#太空#穿越短剧",
       "filterable": 1
     },
-
- 
-    {
-      "key": "cms_baofeng",
-      "name": "暴风┃资源",
-      "jar": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
-      "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+"key": "cms_bfzy2",
+            "name": "🌪️暴风影视(1080p)",
+            "type": 1,
+            "api": "https://bfzy2.tv/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
 {
 "key":"多多",
 "name":"❤多多影视(4k超清)",
