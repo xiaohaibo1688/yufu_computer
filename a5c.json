@@ -88,6 +88,9 @@
     "jar":"https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png",
     "ext":"7lj763gg0939791h1l3888jig44gi291li"
     },
+  {
+"key":"ka","name":"\ud83d\udd25\u53ef\u53ef\u5f71\u89c6","type":3,"api":"http://43.249.195.13:10213/pyy/kanke.py","searchable":1,"group":"1","changeable":1,"quickSearch":1,"filterable":1
+},
    {
 "key":"jl","name":"🍊橘汁影视(1080p)","type":3,"api":"http://43.249.195.13:10213/pyy/\u6a58\u6c41.py","searchable":1,"group":"1","changeable":1,"quickSearch":1,"filterable":1
 },
